@@ -1,0 +1,84 @@
+{
+  "commit": "31a25e2038fe7c1e89965b9f1e69ca21f9af3a29",
+  "python": "3.12.3",
+  "platform": "Linux",
+  "source_sha256": "1db48f98867196b4a06b88eddbe13304253e36007993b9267b3d4257e3f9b3f0",
+  "graphs": 18,
+  "calls": 1728,
+  "max_float_discrepancy": 3.3306690738754696e-16,
+  "counts": [
+    {
+      "steps": 1,
+      "worse": 0,
+      "equal": 24,
+      "better": 6
+    },
+    {
+      "steps": 2,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 3,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 4,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 5,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 6,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 7,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 8,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 9,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 10,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 11,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    },
+    {
+      "steps": 12,
+      "worse": 0,
+      "equal": 0,
+      "better": 30
+    }
+  ],
+  "first_witness": null
+}

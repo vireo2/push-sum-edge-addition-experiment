@@ -1,0 +1,58 @@
+{
+  "commit": "31a25e2038fe7c1e89965b9f1e69ca21f9af3a29",
+  "python": "3.12.3",
+  "platform": "Linux",
+  "source_sha256": "1db48f98867196b4a06b88eddbe13304253e36007993b9267b3d4257e3f9b3f0",
+  "graphs": 1606,
+  "calls": 154176,
+  "max_float_discrepancy": 5.551115123125783e-16,
+  "counts": [
+    {
+      "steps": 1,
+      "worse": 0,
+      "equal": 5916,
+      "better": 1524
+    },
+    {
+      "steps": 2,
+      "worse": 1308,
+      "equal": 240,
+      "better": 5892
+    },
+    {
+      "steps": 3,
+      "worse": 1140,
+      "equal": 0,
+      "better": 6300
+    },
+    {
+      "steps": 4,
+      "worse": 1140,
+      "equal": 0,
+      "better": 6300
+    },
+    {
+      "steps": 5,
+      "worse": 1116,
+      "equal": 0,
+      "better": 6324
+    },
+    {
+      "steps": 6,
+      "worse": 1020,
+      "equal": 0,
+      "better": 6420
+    }
+  ],
+  "first_witness": {
+    "mask": 591,
+    "added_edge": [
+      1,
+      2
+    ],
+    "steps": 2,
+    "before": "11/52",
+    "after": "35/148",
+    "direction": "worse"
+  }
+}
